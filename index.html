@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <title>Fleek Media CRM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Fleek Media CRM home"><span class="brand-mark">F</span><span>Fleek Media<span class="brand-sub">CLIENT WORKSPACE</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span> Overview</button>
+        <button class="nav-item" data-view="leads"><span>◎</span> Leads <span class="nav-count" id="lead-count">0</span></button>
+        <button class="nav-item" data-view="opportunities"><span>◈</span> Opportunities</button>
+        <button class="nav-item" data-view="accounts"><span>▦</span> Accounts</button>
+        <button class="nav-item" data-view="contacts"><span>♙</span> Contacts</button>
+        <button class="nav-item" data-view="activities"><span>◷</span> Activities</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="local-note"><span class="status-dot"></span><span><b>Private workspace</b><small>Saved in this browser</small></span></div><button class="nav-item" data-view="settings"><span>⚙</span> Data & setup</button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="crumb"><span>Fleek Media</span><span class="crumb-slash">/</span><b id="crumb-current">Overview</b></div><div class="top-actions"><span class="today" id="today"></span><button class="avatar" title="Local workspace" aria-label="Local workspace">FM</button></div></header>
+      <section id="view" class="content"></section>
+    </main>
+  </div>
+  <dialog id="record-dialog" class="record-dialog"><form method="dialog" id="record-form"><div class="dialog-head"><div><p class="eyebrow" id="dialog-eyebrow">NEW RECORD</p><h2 id="dialog-title">Add lead</h2></div><button class="icon-button" value="cancel" aria-label="Close">×</button></div><div id="form-fields" class="form-grid"></div><div class="dialog-footer"><button class="button secondary" value="cancel">Cancel</button><button class="button primary" id="save-record" value="default">Save record</button></div></form></dialog>
+  <dialog id="confirm-dialog" class="record-dialog confirm-dialog"><form method="dialog"><div class="dialog-head"><div><p class="eyebrow">CONFIRM ACTION</p><h2 id="confirm-title">Delete record?</h2></div><button class="icon-button" value="cancel" aria-label="Close">×</button></div><p class="muted" id="confirm-text"></p><div class="dialog-footer"><button class="button secondary" value="cancel">Cancel</button><button class="button danger" id="confirm-yes" value="default">Delete</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
